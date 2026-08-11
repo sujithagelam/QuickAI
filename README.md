@@ -387,16 +387,12 @@ screenshots/
 └── resume-review.png
 ```
 
-Example:
-
-```markdown
 ![Dashboard](screenshots/dashboard.png)
 ![Home](screenshots/home.png)
 ![image](screenshots/image.png)
 ![remove](screenshots/remove.png)
 ![resume](screenshots/resume.png)
 ![title](screenshots/title.png)
-```
 
 ---
 
