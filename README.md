@@ -403,10 +403,10 @@ Example:
 ## 🌐 Live Demo
 
 **Frontend:**
-[Add your Vercel URL here.](https://quick-ai-kappa-black.vercel.app/)
+[frontend URL Link.](https://quick-ai-kappa-black.vercel.app/)
 
 **Backend API:**
-[Add your Render URL here.](https://quickai-backend-n363.onrender.com)
+[Backend URL here.](https://quickai-backend-n363.onrender.com)
 
 ---
 
